@@ -424,3 +424,6 @@
 2026-12-19 18:56:47+0000 INFO ckm_to_jira - Script version 0.6.0
 2026-12-19 18:56:47+0000 INFO ckm_to_jira - Starting CKM CR → Jira issues.
 2026-12-19 18:57:17+0000 INFO ckm_to_jira - Error: Could not connect to JIRA to get issues.
+2026-12-20 18:57:01+0000 INFO ckm_to_jira - Script version 0.6.0
+2026-12-20 18:57:01+0000 INFO ckm_to_jira - Starting CKM CR → Jira issues.
+2026-12-20 18:57:25+0000 INFO ckm_to_jira - Error: Could not connect to JIRA to get issues.
